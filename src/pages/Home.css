@@ -1,0 +1,30 @@
+.home-container h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+/* This is our responsive grid */
+.movie-grid {
+  display: grid;
+  /* Create columns:
+     - On small screens: 2 columns
+     - On larger screens: As many 200px columns as can fit */
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem; /* Space between cards */
+}
+
+/* Basic loading and error styles */
+.loading-spinner,
+.error-message {
+  font-size: 1.5rem;
+  text-align: center;
+  margin-top: 5rem;
+}
+/* ... all your existing .home-container, .movie-grid, etc. styles ... */
+
+.empty-watchlist-message {
+  font-size: 1.2rem;
+  text-align: center;
+  margin-top: 3rem;
+  color: #aaa;
+}
